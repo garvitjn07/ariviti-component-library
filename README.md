@@ -1,6 +1,6 @@
 # Ariviti Component Library
 
-Explore 16 reusable components across 70 designs from 51 marketing pages. This interactive prototype lets reviewers compare the original layouts with proposed Ariviti designs and try changes before CMS implementation.
+Explore 48 proposed designs across 16 reusable components using content from 51 marketing pages. This interactive prototype lets reviewers compare the original layouts with proposed Ariviti designs and try changes before CMS implementation.
 
 ## Try a design
 
@@ -18,6 +18,7 @@ Edits stay in memory. Reload to restore the examples. Forms are for preview only
 | --- | --- |
 | [index.html](index.html) | Standalone website with embedded styles, scripts and assets |
 | [APPROACH.md](APPROACH.md) | How the designs were grouped, built and tested, with a worked example |
+| [reference.txt](reference.txt) | Website, prototype and library links |
 | [PROMPTS.md](PROMPTS.md) | Consolidated brief and chronological summary of the requests behind the prototype |
 
 ## Publish on GitHub Pages

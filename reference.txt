@@ -1,0 +1,17 @@
+Ariviti component library
+
+Library and review instructions
+https://github.com/garvitjn07/ariviti-component-library
+
+Ariviti website
+https://ariviti.com/
+
+Marketing prototype v1.0.821
+https://cdn.ariviti.com/atmos/site_v1.0.821/website/index.html
+
+Layout gallery
+https://cdn.ariviti.com/atmos/site_v1.0.821/website/layout-gallery.html
+
+To review the same content in a new design, open Components > Cards & directory,
+choose Product Engineering and use Configure > Layout > Design.
+Use Compare to view the marketing original alongside the proposal.

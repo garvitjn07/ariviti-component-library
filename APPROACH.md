@@ -30,7 +30,7 @@ Keep changes local to the selected example. Two pages can use the same family wh
 
 1. Find the Careers hiring steps and open **Configure**.
 2. Under **Content**, make headings bold. Under **Items**, add a step called “Meet the team” and move it to second place.
-3. Under **Layout → Design**, choose the Fraud Alert cards and then the Layout Gallery sequence.
+3. Under **Layout → Design**, choose **Numbered cards** and then **Numbered sequence**.
 4. Check that “Meet the team” stays second and bold in both designs. Open **Compare** and verify that the original still has its initial steps.
 
 This exercise checks three decisions at once. Formatting applies to future entries, each step carries its own content, and the chosen design controls how those steps appear. Reloading clears review edits.

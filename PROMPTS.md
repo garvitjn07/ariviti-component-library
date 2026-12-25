@@ -82,8 +82,24 @@ Pull the latest repository changes and integrate pending work into main.
 
 Keep PROMPTS.md as the single request history and update it after each prompt. Retire obsolete review materials and their references. Document how the design was created and publish the guide with the library.
 
+### 17. Show only proposed designs
+
+Open every page example in a proposed design. Keep existing marketing layouts out of the design choices and update the HTML on GitHub.
+
+### 18. Update the prompt log
+
+Include the design change in the prompt history alongside the HTML update.
+
+### 19. Review archived files
+
+Check the purpose of the offline review package and five-component backup. Remove only archives that no longer serve a purpose.
+
+### 19. Share reference links
+
+Add reference.txt to GitHub so reviewers can find the public design references.
+
 ## Final review example
 
-Open the Careers hiring process. In **Content**, make all headings bold. In **Items**, select **+ Add item**, enter a step title and move the step to a different position. Confirm that the new title inherits the same formatting as the existing titles. Under **Configure → Layout → Design**, switch to the Fraud Alert cards and then to the Layout Gallery sequence. The edited title, formatting and step order should remain intact. In **Compare**, the marketing original should remain unchanged.
+Open the Careers hiring process. In **Content**, make all headings bold. In **Items**, select **+ Add item**, enter a step title and move the step to a different position. Confirm that the new title inherits the same formatting as the existing titles. Under **Configure → Layout → Design**, switch to Numbered cards and then to Numbered sequence. The edited title, formatting and step order should remain intact. In **Compare**, the marketing original should remain unchanged.
 
 The current HTML prototype groups 70 source designs from 51 pages into 16 reusable component families. The earlier 20-component target was superseded by the later request to consolidate shared functionality. These counts describe the prototype and do not represent a commitment to build 16 new CMS components.
