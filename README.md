@@ -17,6 +17,7 @@ Edits stay in memory. Reload to restore the examples. Forms are for preview only
 | File | Purpose |
 | --- | --- |
 | [index.html](index.html) | Standalone website with embedded styles, scripts and assets |
+| [APPROACH.md](APPROACH.md) | How the designs were grouped, built and tested, with a worked example |
 | [PROMPTS.md](PROMPTS.md) | Consolidated brief and chronological summary of the requests behind the prototype |
 
 ## Publish on GitHub Pages

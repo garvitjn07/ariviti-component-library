@@ -6,7 +6,7 @@ This document restates the project requests in chronological order. The wording 
 
 ## Consolidated prompt
 
-Build an interactive HTML component library that lets stakeholders see how the marketing team’s proposed website would look on Ariviti’s corporate site. Review every page of the shared marketing prototype, the production website and the Admin Console. Set aside the requirements document for this exercise.
+Build an interactive HTML component library that lets stakeholders see how the marketing team’s proposed website would look on Ariviti’s corporate site. Review every page of the shared marketing prototype, the production website and the Admin Console.
 
 Group components by what they do. When several pages present the same kind of content in different ways, create one reusable component with selectable designs. Preserve Ariviti’s typography, colours, branding and spacing. Use realistic page content and a full-width preview.
 
@@ -20,15 +20,15 @@ Identify where an existing Admin Console template can support a proposal, where 
 
 ### 1. Analyse the marketing prototype and build the library
 
-Review all marketing pages to identify recurring components, layout patterns and visual variations. Use the production website as the brand reference and the Admin Console as the editing reference. Retain tab-based navigation, provide full-width previews and support live configuration. Let the designs found during the review determine the component count, without limiting it to the 11 examples in the sample.
+Review all marketing pages to identify recurring components, layout patterns and visual variations. Use the production website as the brand reference and the Admin Console as the editing reference. Retain tab-based navigation, provide full-width previews and support live configuration. Let the designs found during the review determine the component count.
 
 ### 2. Fix the preview and reduce duplication
 
 Investigate why the HTML displays code instead of the interactive preview. Consolidate similar components and give each one enough configuration options to support several designs.
 
-### 3. Restore sample usability and broaden coverage
+### 3. Broaden coverage
 
-Check the supplied sample separately and provide a working version. At this stage, include at least 20 components to demonstrate the breadth of the marketing proposals.
+At this stage, include at least 20 components to demonstrate the breadth of the marketing proposals.
 
 ### 4. Simplify navigation and explain feasibility
 
@@ -65,6 +65,22 @@ Remove the separate Arrangement control. Put **Design** in its place under **Con
 ### 12. Separate shared formatting from individual item editing
 
 Avoid showing the same editable text in both Content and Items. Let editors format a text category once in Content. For example, choosing Bold for headings should update every heading in the selected component, including headings on items added later. Provide a **+ Add item** button in Items for repeatable content. New entries should be independently editable and inherit the component’s formatting.
+
+### 13. Prepare the library for GitHub Pages
+
+Create a publication folder with the standalone HTML, a README and the project prompts. Explain how the local source files support the published design.
+
+### 14. Establish a GitHub workflow
+
+Clone the component library repository. For future updates, pull main, synchronize the local HTML export, then commit and push the reviewed changes.
+
+### 15. Synchronize the library
+
+Pull the latest repository changes and integrate pending work into main.
+
+### 16. Consolidate documentation and explain the design
+
+Keep PROMPTS.md as the single request history and update it after each prompt. Retire obsolete review materials and their references. Document how the design was created and publish the guide with the library.
 
 ## Final review example
 
