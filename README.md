@@ -4,7 +4,7 @@ Explore 16 reusable components across 70 designs from 51 marketing pages. This i
 
 ## Try a design
 
-1. Open the GitHub Pages site or download [docs/index.html](docs/index.html) and open it in a browser. The interactive controls require JavaScript.
+1. Open the GitHub Pages site or download [index.html](index.html) and open it in a browser. The interactive controls require JavaScript.
 2. Choose **Pages** to step through a page in order, or **Components** to see where a component appears.
 3. Select **Compare** to see the marketing original alongside the proposal.
 4. In **Configure > Content**, change a heading. Under **Layout > Design**, switch designs and check that the new heading stays in place.
@@ -16,20 +16,20 @@ Edits stay in memory. Reload to restore the examples. Forms are for preview only
 
 | File | Purpose |
 | --- | --- |
-| [docs/index.html](docs/index.html) | Standalone website with embedded styles, scripts and assets |
+| [index.html](index.html) | Standalone website with embedded styles, scripts and assets |
 | [PROMPTS.md](PROMPTS.md) | Consolidated brief and chronological summary of the requests behind the prototype |
 
 ## Publish on GitHub Pages
 
-1. Upload the contents of this folder to the root of a dedicated repository on the main branch. Preserve the docs folder.
+1. Open the repository on GitHub.
 2. In **Settings > Pages**, under **Build and deployment**, choose **Deploy from a branch**.
-3. Select **main** and **/docs**, then save. When deployment finishes, use **Visit site** on the Pages settings screen.
+3. Select **main** and **/ (root)**, then save. When deployment finishes, use **Visit site** on the Pages settings screen.
 
-Only the docs folder is served by Pages. Anyone who can read the repository can also see the prompt history. Review it before making the repository public.
+The repository root is published. Treat the README, prompt history and any additional files as public.
 
 ## Update the site
 
-Replace docs/index.html with the latest standalone export and commit it to main. Put any extra public pages or assets under docs and use relative links such as ./assets/logo.svg. Keep review notes outside docs.
+Replace index.html with the latest standalone export and commit it to main. Put any extra public pages or assets in the repository and use relative links such as ./assets/logo.svg. Keep review notes outside the repository.
 
 The original workspace uses library-src to assemble and test the export. Hosting requires no Node.js installation, application server or CMS.
 
