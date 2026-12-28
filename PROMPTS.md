@@ -98,6 +98,14 @@ Check the purpose of the offline review package and five-component backup. Remov
 
 Add reference.txt to GitHub so reviewers can find the public design references.
 
+### 20. Restore the Bento grid
+
+Match the Layout Gallery Bento design in Product Engineering and other Bento examples. Keep the change local and uncommitted.
+
+### 21. Commit and push the library
+
+Commit the pending component library changes and push them to the library repository.
+
 ## Final review example
 
 Open the Careers hiring process. In **Content**, make all headings bold. In **Items**, select **+ Add item**, enter a step title and move the step to a different position. Confirm that the new title inherits the same formatting as the existing titles. Under **Configure → Layout → Design**, switch to Numbered cards and then to Numbered sequence. The edited title, formatting and step order should remain intact. In **Compare**, the marketing original should remain unchanged.

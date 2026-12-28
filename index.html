@@ -865,10 +865,18 @@ a.card{transition:border-color .15s,transform .15s}a.card:hover{border-color:var
 .pg [data-block][data-collection=intro] [data-items=collection]>:nth-child(n){border:0;border-radius:0;text-align:center;align-items:center;background:var(--ground);padding:40px;border-bottom:1px solid var(--t20)}
 .pg [data-block][data-collection=intro] [data-items=collection] :is(h2,h3,h4){font-size:clamp(26px,3vw,40px)}
 .pg [data-block][data-collection=intro] [data-items=collection] p{max-width:62ch}
-@media(min-width:800px){
-.pg [data-block][data-collection=bento] [data-items=collection]{grid-template-columns:repeat(3,minmax(0,1fr))}
-.pg [data-block][data-collection=bento] [data-items=collection]>:first-child{grid-column:span 2!important;grid-row:span 2!important;background:var(--ground);justify-content:center}
-.pg [data-block][data-collection=bento] [data-items=collection]>:only-child{grid-column:1/-1!important}
+.pg [data-block][data-collection=bento] [data-items=collection]{grid-template-columns:1fr;gap:14px}
+.pg [data-block][data-collection=bento] [data-items=collection]>:first-child{background:var(--dark);border-color:var(--dark);color:white}
+.pg [data-block][data-collection=bento] [data-items=collection]>:first-child :is(h2,h3,h4,.h,.tl,.k,.go,.go .ic){color:white}
+.pg [data-block][data-collection=bento] [data-items=collection]>:first-child :is(p,.deliv span){color:var(--ond)}
+@media(min-width:901px){
+.pg [data-block][data-collection=bento] [data-items=collection]:not(.custom-grid){
+ grid-template-columns:repeat(6,minmax(0,1fr))}
+.pg [data-block][data-collection=bento]:not([data-fixed-columns]) [data-items=collection]:not(.custom-grid)>*{grid-column:span 2!important}
+ /* Start with pairs so the remaining cards fill complete rows of three. */
+.pg [data-block][data-collection=bento]:not([data-fixed-columns]) [data-items=collection]:not(.custom-grid):has(>:first-child:nth-last-child(3n+2))>:nth-child(-n+2),
+.pg [data-block][data-collection=bento]:not([data-fixed-columns]) [data-items=collection]:not(.custom-grid):has(>:first-child:nth-last-child(3n+4))>:nth-child(-n+4){grid-column:span 3!important}
+.pg [data-block][data-collection=bento] [data-items=collection]:not(.custom-grid)>:only-child{grid-column:1/-1!important}
 }
 .pg [data-intro=intro] .wrap{text-align:center}
 .pg [data-intro=intro] :is(.hgrid,.hgrid2,.lpgrid){grid-template-columns:minmax(0,1fr);justify-items:center}
@@ -1369,7 +1377,9 @@ function designChoices(x){
 }
 function chosenDesign(x){
  if(x.design?.presentation)return x.design.presentation
- if(family(x)==='Cards & directory')return 'cards'
+ if(family(x)==='Cards & directory'){
+ return x.k==='bento'||x.html.includes('data-variant="bento"')?'bento':'cards'
+ }
  if(family(x)!=='Timeline & process')return Object.keys(designChoices(x))[0]
  if(x.k==='steps-list')return x.html.includes('data-variant="timeline"')?'timeline':'horizontal'
  return x.k
@@ -1505,10 +1515,18 @@ const presentationCSS=`
 .pg [data-block][data-collection=intro] [data-items=collection]>:nth-child(n){border:0;border-radius:0;text-align:center;align-items:center;background:var(--ground);padding:40px;border-bottom:1px solid var(--t20)}
 .pg [data-block][data-collection=intro] [data-items=collection] :is(h2,h3,h4){font-size:clamp(26px,3vw,40px)}
 .pg [data-block][data-collection=intro] [data-items=collection] p{max-width:62ch}
-@media(min-width:800px){
-.pg [data-block][data-collection=bento] [data-items=collection]{grid-template-columns:repeat(3,minmax(0,1fr))}
-.pg [data-block][data-collection=bento] [data-items=collection]>:first-child{grid-column:span 2!important;grid-row:span 2!important;background:var(--ground);justify-content:center}
-.pg [data-block][data-collection=bento] [data-items=collection]>:only-child{grid-column:1/-1!important}
+.pg [data-block][data-collection=bento] [data-items=collection]{grid-template-columns:1fr;gap:14px}
+.pg [data-block][data-collection=bento] [data-items=collection]>:first-child{background:var(--dark);border-color:var(--dark);color:white}
+.pg [data-block][data-collection=bento] [data-items=collection]>:first-child :is(h2,h3,h4,.h,.tl,.k,.go,.go .ic){color:white}
+.pg [data-block][data-collection=bento] [data-items=collection]>:first-child :is(p,.deliv span){color:var(--ond)}
+@media(min-width:901px){
+.pg [data-block][data-collection=bento] [data-items=collection]:not(.custom-grid){
+ grid-template-columns:repeat(6,minmax(0,1fr))}
+.pg [data-block][data-collection=bento]:not([data-fixed-columns]) [data-items=collection]:not(.custom-grid)>*{grid-column:span 2!important}
+ /* Start with pairs so the remaining cards fill complete rows of three. */
+.pg [data-block][data-collection=bento]:not([data-fixed-columns]) [data-items=collection]:not(.custom-grid):has(>:first-child:nth-last-child(3n+2))>:nth-child(-n+2),
+.pg [data-block][data-collection=bento]:not([data-fixed-columns]) [data-items=collection]:not(.custom-grid):has(>:first-child:nth-last-child(3n+4))>:nth-child(-n+4){grid-column:span 3!important}
+.pg [data-block][data-collection=bento] [data-items=collection]:not(.custom-grid)>:only-child{grid-column:1/-1!important}
 }
 .pg [data-intro=intro] .wrap{text-align:center}
 .pg [data-intro=intro] :is(.hgrid,.hgrid2,.lpgrid){grid-template-columns:minmax(0,1fr);justify-items:center}
